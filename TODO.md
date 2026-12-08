@@ -1,0 +1,4 @@
+- Providers: Replace pytesseract with a neural OCR (RapidOCR)
+- Providers: Add a new local, lightweight vision LLM provider
+- Develop API
+- Bug fixes
