@@ -19,7 +19,7 @@ This tool should not be used alone, but rather to supplement other checks.
 Multiple methods of image recognition are available to use, currently the following are supported:
 
 * local (default, via pytesseract)
-* AWS Rekognition (TODO)
+* AWS Rekognition (boto3)
 * Google Cloud (google-cloud-vision)
 
 The provider can currently be set by setting the PROVIDER const within main.py (future releases will allow provider to be set via command line arguments). You can also add your own image recognition providers within ```providers/```
@@ -40,6 +40,16 @@ Configuration is only required for the active provider plugin that is enabled. F
 Ensure that a valid API key is set via the GOOGLE_APPLICATION_CREDENTIALS environment variable.
 
 ```export GOOGLE_APPLICATION_CREDENTIALS="/home/you/project-000-fff.json"```
+
+### AWS Rekognition (aws)
+#### Configure credentials
+Configure AWS credentials and region via `aws configure` or environment variables:
+
+```
+export AWS_ACCESS_KEY_ID="your-access-key-id"
+export AWS_SECRET_ACCESS_KEY="your-secret-access-key"
+export AWS_DEFAULT_REGION="us-east-1"
+```
 
 # Executing
 
