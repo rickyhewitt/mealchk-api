@@ -33,7 +33,7 @@ def analyze(ingredientsRaw):
     for ingredient in ingredientList:
         # print("Ingredient: ", ingredient)
         for prohibited in prohibitedList:
-            if ingredient.find(prohibited) > 0 or ingredient == prohibited:
+            if prohibited in ingredient:
                 # print("Found: ", (ingredient))
                 detectedList.append(ingredient)
                 # print("Found: ", ingredient)
