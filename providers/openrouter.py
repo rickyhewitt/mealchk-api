@@ -102,7 +102,7 @@ def image_to_string(img):
 
     resolved_model = data.get("model", model)
     if text:
-        print(f"Image analysis complete via OpenRouter ({resolved_model}): ")
+        print(f"Image analysis complete via OpenRouter ({resolved_model}): \n")
         print(text)
     else:
         print("No text detected")
