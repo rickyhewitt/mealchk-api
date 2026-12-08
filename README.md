@@ -21,8 +21,9 @@ Multiple methods of image recognition are available to use, currently the follow
 * local (default, via pytesseract)
 * AWS Rekognition (boto3)
 * Google Cloud (google-cloud-vision)
+* OpenRouter (vision models, defaults to `openrouter/free`)
 
-The provider can currently be set by setting the PROVIDER const within main.py (future releases will allow provider to be set via command line arguments). You can also add your own image recognition providers within ```providers/```
+The provider can be selected via the `-p` / `--provider` CLI flag (defaults to `local`). You can also add your own image recognition providers within ```providers/```
 
 # Installation & Setup
 
@@ -51,6 +52,16 @@ export AWS_SECRET_ACCESS_KEY="your-secret-access-key"
 export AWS_DEFAULT_REGION="us-east-1"
 ```
 
+### OpenRouter (openrouter)
+#### Configure API key
+Set your OpenRouter API key via the `OPENROUTER_API_KEY` environment variable. By default, the provider uses `openrouter/free`, which automatically routes image requests to an available free vision model. You can optionally override the model via `OPENROUTER_MODEL`.
+
+```
+export OPENROUTER_API_KEY="your-openrouter-api-key"
+# Optional: override the default model (default: openrouter/free)
+export OPENROUTER_MODEL="openrouter/free"
+```
+
 # Executing
 
 ```
@@ -76,6 +87,10 @@ python main.py mealchk-cli
 **Example 2 (multiple images):**
 
 ```python3 main.py img/sample/ingredients2.jpg img/sample/ingredients3.jpg```
+
+**Example 3 (specifying a provider):**
+
+```python3 main.py --provider openrouter img/sample/ingredients1.jpg```
 
 ## Sample images
 
