@@ -30,7 +30,9 @@ def main():
         text = providermod.image_to_string(file_i)
         # print("Image analysis: ", text)
         # Perform analysis via mealchk
-        mealchk.analyze(text)
+        result = mealchk.analyze(text)
+        print("Ingredients list: \n", result["ingredients"])
+        print("\n", "Warning: ", result["warnings"])
 
 if __name__=="__main__":
     main()

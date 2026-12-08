@@ -30,8 +30,6 @@ def analyze(ingredientsRaw):
         if formattedIngredient not in ingredientList:
             ingredientList.append(formattedIngredient)
 
-    print("Ingredients list: \n", ingredientList)
-
     for ingredient in ingredientList:
         # print("Ingredient: ", ingredient)
         for prohibited in prohibitedList:
@@ -40,4 +38,7 @@ def analyze(ingredientsRaw):
                 detectedList.append(ingredient)
                 # print("Found: ", ingredient)
 
-    print("\n", "Warning: ", detectedList)
+    return {
+        "ingredients": ingredientList,
+        "warnings": detectedList,
+    }
