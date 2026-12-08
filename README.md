@@ -7,11 +7,11 @@ This tool should not be used alone, but rather to supplement other checks.
 
 # Screenshots
 
-**Example #1 (Original image + mealchk-cli output):**
+**Example #1 (Original image + mealchk-cli output, using google cloud vision):**
 
 <img src="https://github.com/user-attachments/assets/17c38445-22d1-48e0-a1ee-236e6f27f338" alt="Example 1" width="720" />
 
-**Example #2 (Original image + mealchk-cli output):**
+**Example #2 (Original image + mealchk-cli output, using local pytesseract):**
 
 <img src="https://github.com/user-attachments/assets/c5e48545-e267-490c-b17b-e8de1fdcbb49" alt="Example 2" width="720" />
 
